@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+target/
+bin/
+obj/
+.Rhistory
+.RData
+.DS_Store
+# Dataset and generated model artifacts
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+archive.zip

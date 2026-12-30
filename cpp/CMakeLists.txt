@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(movie_genre_cpp LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(nlohmann_json 3.11 REQUIRED)
+add_executable(movie_genre src/main.cpp)
+target_link_libraries(movie_genre PRIVATE nlohmann_json::nlohmann_json)
